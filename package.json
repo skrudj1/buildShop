@@ -1,0 +1,15 @@
+{
+  "name": "build-materials-order",
+  "version": "1.0.0",
+  "description": "Консольное приложение для формирования заявок на строительные материалы",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["construction", "materials", "order"],
+  "license": "MIT"
+}
